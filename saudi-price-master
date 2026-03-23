@@ -1,0 +1,17 @@
+# 1. Initialize git in your folder
+git init
+
+# 2. Add all your "Masterpiece" files
+git add .
+
+# 3. Create your first save point (Commit)
+git commit -m "Initial Build: Saudi Tech Intel v1.0"
+
+# 4. Rename the branch to 'main'
+git branch -M main
+
+# 5. Connect to your GitHub (Replace with YOUR link from GitHub)
+git remote add origin https://github.com/YOUR_USERNAME/saudi-price-intel.git
+
+# 6. Push the code to the cloud
+git push -u origin main
